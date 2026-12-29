@@ -1,0 +1,19 @@
+# Binaries and build outputs
+/competition-market-analysis
+*.exe
+*.test
+*.out
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated reports
+/brief.md
+/brief.json
+/dist/
+
+# Editor / OS
+.DS_Store
+*.swp
