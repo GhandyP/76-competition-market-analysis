@@ -1,0 +1,146 @@
+[
+  {
+    "id": "src-001",
+    "URL": "https://nordicgrid.example/pricing?utm_source=newsletter",
+    "capturedAt": "2026-12-10",
+    "publisher": "NordicGrid Official",
+    "sourceType": "pricing_page",
+    "competitor": "NordicGrid",
+    "tags": ["enterprise", "pricing", "cloud"],
+    "text": "NordicGrid Business plan costs $49/seat/month with annual billing and includes a self-serve free tier for up to 5 seats. Custom enterprise pricing includes dedicated regions and volume discounts.",
+    "structuredClaims": [
+      {
+        "competitor": "NordicGrid",
+        "category": "pricing",
+        "statement": "Business plan costs $49/seat/month with annual billing"
+      },
+      {
+        "competitor": "NordicGrid",
+        "category": "capabilities",
+        "statement": "Dedicated multi-region deployment is included on Enterprise plans"
+      }
+    ]
+  },
+  {
+    "id": "src-002",
+    "URL": "https://nordicgrid.example/pricing/",
+    "capturedAt": "2026-12-10",
+    "publisher": "NordicGrid Official",
+    "sourceType": "pricing_page",
+    "competitor": "NordicGrid",
+    "tags": ["enterprise", "pricing", "cloud"],
+    "text": "Duplicate snapshot of NordicGrid pricing page after URL tracking parameters are stripped."
+  },
+  {
+    "id": "src-003",
+    "URL": "https://nordicgrid.example/trust",
+    "capturedAt": "2026-12-15",
+    "publisher": "NordicGrid Trust Center",
+    "sourceType": "security_trust_center",
+    "competitor": "NordicGrid",
+    "tags": ["security", "sla", "enterprise"],
+    "text": "NordicGrid holds SOC 2 Type II and ISO 27001 certifications with SAML SSO and audit logs. Enterprise SLA guarantees 99.99% uptime with 15-minute critical incident response.",
+    "structuredClaims": [
+      {
+        "competitor": "NordicGrid",
+        "category": "security",
+        "statement": "Maintains SOC 2 Type II and ISO 27001 certifications with SAML SSO"
+      },
+      {
+        "competitor": "NordicGrid",
+        "category": "sla",
+        "statement": "Enterprise SLA guarantees 99.99% uptime"
+      }
+    ]
+  },
+  {
+    "id": "src-004",
+    "URL": "https://analyst-digest.example/q4-2026-grid-review",
+    "capturedAt": "2026-12-18",
+    "publisher": "Analyst Digest",
+    "sourceType": "analyst_report",
+    "competitor": "NordicGrid",
+    "tags": ["analyst", "pricing", "enterprise"],
+    "text": "Independent Q4 2026 benchmark confirms NordicGrid Business plan costs $49/seat/month with annual billing. VektorCloud Starter starts at $29/seat/month and exposes real-time streaming APIs for developer teams.",
+    "structuredClaims": [
+      {
+        "competitor": "NordicGrid",
+        "category": "pricing",
+        "statement": "Business plan costs $49/seat/month with annual billing"
+      },
+      {
+        "competitor": "VektorCloud",
+        "category": "pricing",
+        "statement": "Starter plan starts at $29/seat/month"
+      },
+      {
+        "competitor": "VektorCloud",
+        "category": "capabilities",
+        "statement": "Provides real-time streaming APIs for developer teams"
+      }
+    ]
+  },
+  {
+    "id": "src-005",
+    "URL": "https://vektorcloud.example/security",
+    "capturedAt": "2026-12-12",
+    "publisher": "VektorCloud Docs",
+    "sourceType": "official_docs",
+    "competitor": "VektorCloud",
+    "tags": ["security", "developer"],
+    "text": "VektorCloud encrypts data at rest and in transit and provides RBAC. No public uptime SLA page was captured in this snapshot.",
+    "structuredClaims": [
+      {
+        "competitor": "VektorCloud",
+        "category": "security",
+        "statement": "Encrypts data at rest and in transit with RBAC"
+      }
+    ]
+  },
+  {
+    "id": "src-006",
+    "URL": "https://pulseops.example/sla-2026-q1",
+    "capturedAt": "2026-06-15",
+    "publisher": "PulseOps Status",
+    "sourceType": "sla_page",
+    "competitor": "PulseOps",
+    "tags": ["sla", "observability", "mid-market"],
+    "text": "PulseOps Standard plan offers a 99.9% uptime SLA and webhook automation for mid-market teams.",
+    "structuredClaims": [
+      {
+        "competitor": "PulseOps",
+        "category": "sla",
+        "statement": "Standard plan offers a 99.9% uptime SLA"
+      }
+    ]
+  },
+  {
+    "id": "src-007",
+    "URL": "https://forum.example/threads/vektorcloud-rumor",
+    "capturedAt": "2026-12-20",
+    "publisher": "Anonymous Forum",
+    "sourceType": "community_post",
+    "competitor": "VektorCloud",
+    "tags": ["rumor", "pricing"],
+    "text": "Unconfirmed forum post claims VektorCloud is rumored to cut enterprise pricing by 50% next quarter.",
+    "structuredClaims": [
+      {
+        "competitor": "VektorCloud",
+        "category": "pricing",
+        "statement": "VektorCloud is rumored to cut enterprise pricing by 50% next quarter",
+        "supported": false
+      }
+    ]
+  },
+  {
+    "id": "src-008",
+    "URL": "https://intranet.internal/memos/q4-pricing-secret",
+    "capturedAt": "2026-12-22",
+    "publisher": "Internal Strategy Team",
+    "sourceType": "internal_memo",
+    "competitor": "NordicGrid",
+    "confidential": true,
+    "tags": ["internal"],
+    "text": "[INTERNAL] Confidential revenue forecast and api_key=SECRET_DO_NOT_LEAK_1234567890 for unannounced pricing memo."
+  }
+]
